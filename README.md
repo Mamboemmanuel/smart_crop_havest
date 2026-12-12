@@ -1,91 +1,105 @@
-# 🌾 Smart Crop Harvest
+# Smart Crop Harvest
 
-**Smart Crop Harvest** is a digital assistant for crop farmers in Uganda. It helps reduce post-harvest losses, connect farmers to markets, and provide expert AI advisory.
+Smart Crop Harvest, branded in the interface as **AGRO INTELLIGENCE HUB**, is a full-stack agricultural assistant for East African farmers. It combines a React marketplace dashboard with weather risk analysis and Gemini-powered crop advisory.
 
----
+## Features
 
-## 📋 Prerequisites
+- Local demo registration and login
+- Role-aware user and administrator navigation
+- AI crop advisory chat
+- Open-Meteo weather data with blight, heat, and cold risk rules
+- Produce marketplace and agricultural input views
+- Market price, storage, preservation, and reporting pages
+- Responsive React interface
 
-Before you begin, ensure you have **Node.js** installed on your computer.
+## Technology
 
-1.  **Download Node.js**: Go to [nodejs.org](https://nodejs.org/).
-2.  **Install**: Download the "LTS" (Long Term Support) version and follow the installation prompts.
-3.  **Verify**: Open a terminal (Command Prompt or PowerShell) and type:
-    ```bash
-    node -v
-    npm -v
-    ```
-    If you see version numbers, you are ready!
+| Area | Technology |
+|---|---|
+| Frontend | React 19, Vite, React Router, Recharts, Lucide |
+| Backend | Node.js, Express 5 |
+| AI | Google Gemini API |
+| Weather | Open-Meteo API |
+| Testing | Node.js test runner, Playwright |
 
----
+## Repository layout
 
-## 🚀 Installation Guide
+```text
+THE ALPHAS/
+├── client/       React frontend
+└── server/       Express API
+tests/
+├── unit/         Server logic tests
+└── e2e/          Browser tests
+README.md
+DEPLOYMENT.md
+CONTRIBUTIONS.md
+```
 
-This project has two parts: the **Client** (Frontend) and the **Server** (Backend). You need to install dependencies for both.
+## Prerequisites
 
-### 1. Install Server Dependencies
-Open your terminal and run:
+- Node.js 20 or newer
+- npm 10 or newer
+- A Google Gemini API key for live advisory responses
+- Internet access for Open-Meteo and Gemini
+
+## Local setup
+
+From the repository root:
+
 ```bash
-cd server
 npm install
+npm run install:app
+cp "THE ALPHAS/server/.env.example" "THE ALPHAS/server/.env"
 ```
 
-### 2. Configure Environment Variables
-You need a Gemini API key for the AI features to work.
-1.  Inside the `server` folder, create a new file named `.env`.
-2.  Add your API key inside it like this:
-    ```env
-    GEMINI_API_KEY=your_actual_api_key_here
-    PORT=5000
-    ```
+Set `GEMINI_API_KEY` in `THE ALPHAS/server/.env`. `PORT` defaults to `5000`.
 
-### 3. Install Client Dependencies
-Open a **new** terminal window (or go back to the root folder) and run:
+Start both services in separate terminals:
+
 ```bash
-cd client
-npm install
+npm run dev:server
 ```
 
----
-
-## ▶️ How to Start the App
-
-You need to run **two** commands in **two separate** terminal windows.
-
-### Terminal 1: Start the Backend (Server)
 ```bash
-cd server
-npm start
+npm run dev:client
 ```
-*You should see: "Server running on port 5000"*
 
-### Terminal 2: Start the Frontend (Client)
+Open `http://localhost:5173`. The API health endpoint is `http://localhost:5000/`.
+
+## API
+
+| Method | Endpoint | Description |
+|---|---|---|
+| `GET` | `/` | API health check |
+| `GET` | `/api/weather?lat=-1.2921&lon=36.8219` | Current weather, forecast, and crop risks |
+| `POST` | `/api/advisory/chat` | Gemini agricultural advice |
+
+Example:
+
 ```bash
-cd client
-npm run dev
+curl -X POST http://localhost:5000/api/advisory/chat \
+  -H "Content-Type: application/json" \
+  -d '{"message":"How can I reduce tomato leaf blight?"}'
 ```
-*You will see a local URL, usually `http://localhost:5173/`. Ctrl+Click it to open the app in your browser.*
 
----
+## Testing
 
-## 📂 Directories Manual
+```bash
+npm test                 # unit tests
+npm run test:e2e         # Playwright browser tests
+npm run test:all         # unit and e2e
+npm run build            # production frontend build
+```
 
-Here is what the folders contain:
+For a first-time browser setup:
 
-*   **`client/`**: Contains the React frontend code.
-    *   `src/pages/`: The different screens (Home, Advisory, Marketplace, etc.).
-    *   `src/components/`: Reusable UI parts (Header, Footer, Cards).
-    *   `src/assets/`: Images and icons.
-*   **`server/`**: Contains the Node.js/Express backend code.
-    *   `index.js`: The main server file.
-    *   `advisoryController.js`: Logic for the AI Chat.
-    *   `.env`: **Crucial!** Stores your secret API keys.
-*   **`sun dry tomato and powder/`**: Resources/images related to preservation methods.
+```bash
+npx playwright install chromium
+```
 
----
+## Security and data
 
-## 🛠️ Troubleshooting
+Never commit real API keys or `.env` files. Authentication is currently a browser-local demo, not a production identity service. Production use requires server-side authentication, password hashing, a database, authorization, CSRF/XSS protections, rate limiting, and secrets management.
 
-*   **"Command not found"**: Ensure Node.js is installed and added to your PATH.
-*   **"EADDRINUSE"**: The port is busy. Close other running node processes.
-*   **AI not replying**: Check your `server/.env` file and ensure your `GEMINI_API_KEY` is correct.
+See [DEPLOYMENT.md](DEPLOYMENT.md) for deployment instructions and [CONTRIBUTIONS.md](CONTRIBUTIONS.md) for the development workflow.
