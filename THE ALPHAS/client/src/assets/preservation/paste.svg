@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <defs>
+    <radialGradient id="paste-grad" cx="50%" cy="50%" r="50%" fx="50%" fy="50%">
+      <stop offset="0%" style="stop-color:#b91c1c;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#7f1d1d;stop-opacity:1" />
+    </radialGradient>
+  </defs>
+
+  <!-- Bowl -->
+  <path d="M20 100 Q100 200 180 100" fill="#f3f4f6" stroke="#d1d5db" stroke-width="4" />
+  <ellipse cx="100" cy="100" rx="80" ry="25" fill="#e5e7eb" stroke="#d1d5db" stroke-width="2" />
+  
+  <!-- Paste Inside -->
+  <ellipse cx="100" cy="105" rx="70" ry="20" fill="url(#paste-grad)" />
+  
+  <!-- Spoon -->
+  <path d="M120 90 L180 40" stroke="#9ca3af" stroke-width="8" stroke-linecap="round" />
+  <path d="M100 95 Q120 110 140 95 Q130 80 110 90" fill="#9ca3af" />
+  <ellipse cx="120" cy="95" rx="15" ry="10" fill="#7f1d1d" /> <!-- Paste on spoon -->
+
+  <!-- Texture highlights -->
+  <ellipse cx="80" cy="100" rx="10" ry="5" fill="#ef4444" opacity="0.3" />
+  <ellipse cx="130" cy="110" rx="8" ry="4" fill="#ef4444" opacity="0.3" />
+
+</svg>

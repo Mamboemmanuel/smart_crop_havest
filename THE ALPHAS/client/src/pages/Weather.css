@@ -1,0 +1,135 @@
+.weather-page {
+    padding: var(--spacing-lg) var(--spacing-md);
+    max-width: 800px;
+}
+
+.weather-header {
+    margin-bottom: var(--spacing-lg);
+    text-align: center;
+}
+
+.weather-header h2 {
+    color: var(--primary);
+    margin-bottom: var(--spacing-xs);
+}
+
+.weather-header p {
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+}
+
+/* Risk Cards */
+.risk-section {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-md);
+    margin-bottom: var(--spacing-xl);
+}
+
+.risk-card {
+    display: flex;
+    align-items: flex-start;
+    gap: var(--spacing-md);
+    padding: var(--spacing-md);
+    border-radius: var(--radius-md);
+    border: 1px solid transparent;
+}
+
+.risk-card.high {
+    background-color: #ffebee;
+    border-color: #ef5350;
+    color: #c62828;
+}
+
+.risk-card.medium {
+    background-color: #fff3e0;
+    border-color: #ffb74d;
+    color: #ef6c00;
+}
+
+.risk-card.safe {
+    background-color: #e8f5e9;
+    border-color: #66bb6a;
+    color: #2e7d32;
+}
+
+.risk-icon {
+    flex-shrink: 0;
+    margin-top: 2px;
+}
+
+.risk-content h3 {
+    font-size: 1.1rem;
+    margin-bottom: 4px;
+    color: inherit;
+}
+
+.risk-content p {
+    font-size: 0.9rem;
+    opacity: 0.9;
+}
+
+/* Current Weather */
+.current-weather {
+    background: var(--surface);
+    border-radius: var(--radius-lg);
+    padding: var(--spacing-xl);
+    box-shadow: var(--shadow-sm);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--spacing-xl);
+}
+
+.main-metric {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-md);
+}
+
+.temp-display {
+    display: flex;
+    align-items: flex-start;
+}
+
+.temp-value {
+    font-size: 4rem;
+    font-weight: 700;
+    line-height: 1;
+    color: var(--text-main);
+}
+
+.temp-unit {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: var(--text-secondary);
+    margin-top: var(--spacing-sm);
+}
+
+.metrics-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--spacing-xl);
+    width: 100%;
+}
+
+.metric-item {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--spacing-md);
+    text-align: left;
+}
+
+.metric-item .label {
+    display: block;
+    font-size: 0.875rem;
+    color: var(--text-secondary);
+}
+
+.metric-item .value {
+    display: block;
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: var(--text-main);
+}

@@ -1,0 +1,82 @@
+.about-page {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-xl);
+    padding-bottom: 80px;
+    text-align: center;
+}
+
+.about-hero {
+    background: linear-gradient(135deg, var(--primary), var(--secondary));
+    color: white;
+    padding: var(--spacing-xl) var(--spacing-md);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-md);
+}
+
+.about-hero h1 {
+    font-size: 2rem;
+    margin-bottom: var(--spacing-sm);
+}
+
+.about-hero p {
+    font-size: 1.1rem;
+    opacity: 0.9;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.mission-section,
+.vision-section,
+.values-section {
+    background: var(--surface);
+    padding: var(--spacing-lg);
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-sm);
+    border: 1px solid var(--border);
+}
+
+.about-page h2 {
+    color: var(--primary-dark);
+    margin-bottom: var(--spacing-md);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.values-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: var(--spacing-md);
+    margin-top: var(--spacing-md);
+}
+
+.value-card {
+    background: var(--background);
+    padding: var(--spacing-md);
+    border-radius: var(--radius-md);
+    border: 1px solid var(--border);
+}
+
+.value-card h3 {
+    color: var(--secondary);
+    margin-bottom: 8px;
+    font-size: 1.1rem;
+}
+
+.contact-section {
+    background: #1e293b;
+    color: white;
+    padding: var(--spacing-lg);
+    border-radius: var(--radius-md);
+}
+
+.contact-section h2 {
+    color: white;
+}
+
+.contact-details p {
+    margin: 8px 0;
+    font-size: 1.1rem;
+}

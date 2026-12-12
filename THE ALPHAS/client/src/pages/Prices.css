@@ -1,0 +1,115 @@
+.prices-page {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-lg);
+    padding-bottom: 80px;
+}
+
+.chart-section {
+    background: var(--surface);
+    padding: var(--spacing-md);
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-sm);
+    border: 1px solid var(--border);
+}
+
+.chart-header {
+    margin-bottom: var(--spacing-md);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.chart-header h2 {
+    font-size: 1.2rem;
+    color: var(--text-primary);
+    margin: 0;
+}
+
+.chart-container {
+    width: 100%;
+    height: 300px;
+    /* Fixed height for chart */
+}
+
+.analyst-chat-section {
+    background: var(--surface);
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-sm);
+    border: 1px solid var(--border);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    height: 500px;
+    /* Fixed height for chat area */
+}
+
+.analyst-header {
+    background: linear-gradient(135deg, #1e293b, #334155);
+    /* Darker professional look */
+    color: white;
+    padding: var(--spacing-md);
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+}
+
+.analyst-header h2 {
+    font-size: 1.1rem;
+    margin: 0;
+    color: white;
+}
+
+.analyst-messages {
+    flex: 1;
+    padding: var(--spacing-md);
+    overflow-y: auto;
+    background-color: #f1f5f9;
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-md);
+}
+
+/* Reusing generic message bubble styles, but with specific tweaks if needed */
+.message-bubble {
+    font-size: 0.95rem;
+}
+
+.message-bubble.bot .avatar {
+    background-color: #334155;
+    /* Match header */
+}
+
+.analyst-input-area {
+    padding: var(--spacing-md);
+    border-top: 1px solid var(--border);
+    display: flex;
+    gap: var(--spacing-sm);
+    background-color: white;
+}
+
+.analyst-input-area input {
+    flex: 1;
+    padding: 10px 15px;
+    border: 1px solid var(--border);
+    border-radius: 24px;
+    outline: none;
+}
+
+.analyst-input-area button {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background-color: #334155;
+    color: white;
+    border: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+
+.analyst-input-area button:disabled {
+    background-color: #ccc;
+    cursor: not-allowed;
+}

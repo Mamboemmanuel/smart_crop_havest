@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <defs>
+    <linearGradient id="sun-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#fef3c7;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#fcd34d;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="tomato-slice-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#ef4444;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#b91c1c;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background Sun Rays -->
+  <circle cx="100" cy="100" r="90" fill="url(#sun-grad)" opacity="0.3" />
+  
+  <!-- Drying Rack -->
+  <rect x="20" y="50" width="160" height="100" fill="none" stroke="#6b7280" stroke-width="4" rx="10" />
+  <line x1="20" y1="75" x2="180" y2="75" stroke="#6b7280" stroke-width="2" />
+  <line x1="20" y1="100" x2="180" y2="100" stroke="#6b7280" stroke-width="2" />
+  <line x1="20" y1="125" x2="180" y2="125" stroke="#6b7280" stroke-width="2" />
+  
+  <!-- Tomato Slices -->
+  <circle cx="50" cy="75" r="15" fill="url(#tomato-slice-grad)" stroke="#991b1b" stroke-width="2" />
+  <circle cx="90" cy="75" r="15" fill="url(#tomato-slice-grad)" stroke="#991b1b" stroke-width="2" />
+  <circle cx="130" cy="75" r="15" fill="url(#tomato-slice-grad)" stroke="#991b1b" stroke-width="2" />
+  
+  <circle cx="70" cy="100" r="14" fill="url(#tomato-slice-grad)" stroke="#991b1b" stroke-width="2" />
+  <circle cx="110" cy="100" r="14" fill="url(#tomato-slice-grad)" stroke="#991b1b" stroke-width="2" />
+  <circle cx="150" cy="100" r="14" fill="url(#tomato-slice-grad)" stroke="#991b1b" stroke-width="2" />
+  
+  <circle cx="50" cy="125" r="13" fill="url(#tomato-slice-grad)" stroke="#991b1b" stroke-width="2" />
+  <circle cx="90" cy="125" r="13" fill="url(#tomato-slice-grad)" stroke="#991b1b" stroke-width="2" />
+  <circle cx="130" cy="125" r="13" fill="url(#tomato-slice-grad)" stroke="#991b1b" stroke-width="2" />
+  
+  <!-- Sun Icon -->
+  <circle cx="160" cy="30" r="20" fill="#f59e0b" />
+  <path d="M160 5 L160 15 M160 45 L160 55 M135 30 L145 30 M175 30 L185 30" stroke="#f59e0b" stroke-width="3" />
+</svg>

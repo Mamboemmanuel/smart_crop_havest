@@ -1,0 +1,113 @@
+.storage-page {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-lg);
+    padding-bottom: 80px;
+}
+
+.storage-hero {
+    background: linear-gradient(135deg, #16a34a, #15803d);
+    color: white;
+    padding: var(--spacing-xl) var(--spacing-md);
+    border-radius: var(--radius-lg);
+    text-align: center;
+    box-shadow: var(--shadow-md);
+}
+
+.storage-hero h2 {
+    font-size: 1.8rem;
+    margin-bottom: var(--spacing-sm);
+    color: white;
+}
+
+.storage-hero p {
+    font-size: 1.1rem;
+    opacity: 0.9;
+}
+
+.tips-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: var(--spacing-md);
+}
+
+.tip-card {
+    background: var(--surface);
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-sm);
+    border: 1px solid var(--border);
+    overflow: hidden;
+    transition: transform 0.2s;
+}
+
+.tip-card:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
+}
+
+.tip-header {
+    background-color: var(--secondary-light);
+    padding: var(--spacing-md);
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+    color: var(--primary-dark);
+}
+
+.tip-header h3 {
+    margin: 0;
+    font-size: 1.2rem;
+}
+
+.tip-content {
+    padding: var(--spacing-md);
+}
+
+.tip-content h4 {
+    font-size: 1rem;
+    color: var(--text-primary);
+    margin-bottom: 8px;
+    margin-top: 12px;
+}
+
+.tip-content h4:first-child {
+    margin-top: 0;
+}
+
+.tip-content ul {
+    margin: 0;
+    padding-left: 20px;
+    color: var(--text-secondary);
+    font-size: 0.95rem;
+}
+
+.tip-content li {
+    margin-bottom: 4px;
+}
+
+.storage-chat-section {
+    background: var(--surface);
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-sm);
+    border: 1px solid var(--border);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    height: 500px;
+}
+
+.storage-chat-header {
+    background: linear-gradient(135deg, #ea580c, #c2410c);
+    /* Warm Orange for harvest feel */
+    color: white;
+    padding: var(--spacing-md);
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+}
+
+.storage-chat-header h2 {
+    font-size: 1.1rem;
+    margin: 0;
+    color: white;
+}
